@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>travel Booking Dashboard</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+
+
+    <div class="sidebar">
+        <h2>
+            <i class="fa-solid fa-plane"></i>Travel Booking</h2>
+        <ul>
+            <li class="active"><i class="fa-solid fa-house"></i> Dashboard</li>
+
+            <li><i class="fa-solid fa-ticket"></i> Bookings</li>
+
+            <li><i class="fa-solid fa-location-dot"></i> Destinations</li>
+
+            <li><i class="fa-solid fa-wallet"></i> Payments</li>
+
+            <li><i class="fa-solid fa-user"></i> Profile</li>
+
+            <li><i class="fa-solid fa-gear"></i> Settings</li>
+
+            <li><i class="fa-solid fa-right-from-bracket"></i> Logout</li>
+        </ul>
+
+    </div>
+
+
+
+    <div class="main">
+        <div class="navbar">
+            <div>
+                <h2> Travel booking dashboard
+                </h2>
+                <p> Welcome Back</p>
+            </div>
+            <div class="nav-right">
+                <button id="darkbtn">🌙</button>
+                <i class="fa-solid fa-bell bell"></i>
+                <img src="https://static.vecteezy.com/system/resources/thumbnails/073/257/694/small/unrecognizable-male-person-profile-headshot-vector.jpg" alt="profile">
+            </div>
+        </div>
+        <div class="cards">
+            <div class="card">
+                <i class="fa-solid fa-ticket"></i>
+                <h3> Total Bookings</h3>
+                <h1 id="totalbooking">18
+                </h1>
+            </div>
+            <div class="card">
+                <i class="fa-solid fa-plane-departure"></i>
+                <h3> Upcoming Trips</h3>
+                <h1>8
+                </h1>
+            </div>
+            <div class="card">
+                <i class="fa-solid fa-circle-check"></i>
+                <h3> Completed</h3>
+                <h1>6
+                </h1>
+            </div>
+            <div class="card">
+                <i class="fa-solid fa-circle-xmark"></i>
+                <h3> Cancelled</h3>
+                <h1>4
+                </h1>
+            </div>
+        </div>
+
+        <div class="search-area">
+            <input type="text" id="search" placeholder="Search Destination">
+
+            <select id="statusFilter">
+
+            <option>All</option>
+
+            <option>Confirmed</option>
+
+            <option>Pending</option>
+
+            <option>Cancelled</option>
+
+             </select>
+        </div>
+        <div class="table-section">
+
+            <table>
+
+                <thead>
+
+                    <tr>
+
+                        <th>Destination</th>
+
+                        <th>Date</th>
+
+                        <th>Travelers</th>
+
+                        <th>Price</th>
+
+                        <th>Status</th>
+
+                        <th>Action</th>
+
+                    </tr>
+
+                </thead>
+
+                <tbody id="bookingTable">
+
+                    <tr>
+
+                        <td>Goa</td>
+
+                        <td>10 July</td>
+
+                        <td>2</td>
+
+                        <td>₹12,000</td>
+
+                        <td class="confirmed">
+                            Confirmed
+                        </td>
+
+                        <td>
+
+                            <button class="viewBtn">
+                            View
+                        </button>
+
+                        </td>
+
+                    </tr>
+
+                    <tr>
+
+                        <td>Manali</td>
+
+                        <td>15 July</td>
+
+                        <td>4</td>
+
+                        <td>₹22,000</td>
+
+                        <td class="pending">
+                            Pending
+                        </td>
+
+                        <td>
+
+                            <button class="viewBtn">
+                            View
+                        </button>
+
+                        </td>
+
+                    </tr>
+
+                    <tr>
+
+                        <td>Kashmir</td>
+
+                        <td>20 July</td>
+
+                        <td>3</td>
+
+                        <td>₹35,000</td>
+
+                        <td class="cancelled">
+                            Cancelled
+                        </td>
+
+                        <td>
+
+                            <button class="viewBtn">
+                            View
+                        </button>
+
+                        </td>
+
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+        </div>
+        <div class="upcoming">
+
+            <h2>Upcoming Trips</h2>
+
+            <div class="trip-box">
+
+                <div class="trip">
+                    <h3>Goa</h3>
+                    <p>10 July 2026</p>
+                </div>
+
+                <div class="trip">
+                    <h3>Manali</h3>
+                    <p>15 July 2026</p>
+                </div>
+
+                <div class="trip">
+                    <h3>Dubai</h3>
+                    <p>25 July 2026</p>
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="profile">
+
+            <img src="https://static.vecteezy.com/system/resources/thumbnails/073/257/694/small/unrecognizable-male-person-profile-headshot-vector.jpg" alt="profile">
+
+            <h2>Pranay</h2>
+
+            <p>Frontend Developer</p>
+
+            <button>Edit Profile</button>
+
+        </div>
+
+    </div>
+
+    <div class="modal" id="modal">
+
+        <div class="modal-content">
+
+            <span id="close">&times;</span>
+
+            <h2>Booking Details</h2>
+
+            <p><b>Destination:</b> Goa</p>
+
+            <p><b>Date:</b> 10 July</p>
+
+            <p><b>Travelers:</b> 2</p>
+
+            <p><b>Price:</b> ₹12,000</p>
+
+            <p><b>Status:</b> Confirmed</p>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
+
+</html>
